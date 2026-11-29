@@ -1,0 +1,207 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "TO-247-3_Vertical_A2.7mm"
+		(layer "F.Cu")
+		(descr "TO-247-3 vertical, pitch 5.45 mm, back (metal) face 2.7 mm behind the lead axis (JEDEC: back face to lead 2.21-2.59 + lead thickness / 2; KiCad TO-247-3_Vertical draws the body mirrored with the back face at 2.33 mm, its 3D model is correct); body 15.9 x 5.0 mm (back -2.7, front +2.3), metal plate 2 mm; drill 1.8 mm for the max lead diagonal 1.61 mm (KiCad 1.5), round pads 3.2 mm (annular 0.7 - more copper for heating the thick leads when hand soldering, user-tested); no silk and courtyard behind the back face so the back face can sit flush with the board edge against a heatsink; device rests on the lead shoulders; 3D model raised 0.9 mm so the mounting-hole axis is 20 mm above the board (default for this footprint, change the model Z offset per design); verified against Exicon ECX10N20/ECX10P20-W6")
+		(tags "TO-247 TO-247-3 vertical RM 5.45mm heatsink board edge")
+		(property "Reference" "REF**"
+			(at 5.45 3.5 0)
+			(layer "F.SilkS")
+			(uuid "2480aa42-1480-441f-aa53-fa3d636c5966")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "TO-247-3_Vertical_A2.7mm"
+			(at 5.45 5 0)
+			(layer "F.Fab")
+			(uuid "baf0aee5-ca07-4795-a4ab-372d73f57258")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c87615a5-9bb8-40c1-b485-a48320bf3bb8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "TO-247-3 vertical, pitch 5.45 mm, back (metal) face 2.7 mm behind the lead axis (JEDEC: back face to lead 2.21-2.59 + lead thickness / 2; KiCad TO-247-3_Vertical draws the body mirrored with the back face at 2.33 mm, its 3D model is correct); body 15.9 x 5.0 mm (back -2.7, front +2.3), metal plate 2 mm; drill 1.8 mm for the max lead diagonal 1.61 mm (KiCad 1.5), round pads 3.2 mm (annular 0.7 - more copper for heating the thick leads when hand soldering, user-tested); no silk and courtyard behind the back face so the back face can sit flush with the board edge against a heatsink; device rests on the lead shoulders; 3D model raised 0.9 mm so the mounting-hole axis is 20 mm above the board (default for this footprint, change the model Z offset per design); verified against Exicon ECX10N20/ECX10P20-W6"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "812fa899-83af-44d6-8eaa-a3091afcb0fa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.61 -2.25)
+			(end -2.61 2.41)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fe4969de-c671-4cbb-8b5e-d9b44857d0ec")
+		)
+		(fp_line
+			(start -2.61 2.41)
+			(end 13.51 2.41)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f2aee574-23f0-43d3-9968-309411441c15")
+		)
+		(fp_line
+			(start 13.51 2.41)
+			(end 13.51 -2.25)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5017aeff-cb5a-4031-a625-621a50983ac8")
+		)
+		(fp_rect
+			(start -2.75 -2.7)
+			(end 13.65 2.55)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "64d70e37-7d14-42a3-a681-ae3b791df84e")
+		)
+		(fp_line
+			(start -2.5 -2.7)
+			(end 13.4 -2.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a4cc840f-52ec-4813-a26b-27e039ff259a")
+		)
+		(fp_line
+			(start -2.5 -0.7)
+			(end 13.4 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8636038b-0f17-4e8c-b363-e99c29b84a1d")
+		)
+		(fp_line
+			(start -2.5 2.3)
+			(end -2.5 -2.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f025012a-d127-4a14-a12c-1f7f79f62ec8")
+		)
+		(fp_line
+			(start 13.4 -2.7)
+			(end 13.4 2.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "eb77c7d8-b0f0-47d8-96e6-6085acbc536a")
+		)
+		(fp_line
+			(start 13.4 2.3)
+			(end -2.5 2.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ae2bb66c-3f10-4934-890f-6435b6a94fb9")
+		)
+		(fp_text user "back"
+			(at 5.45 -1.7 0)
+			(layer "F.Fab")
+			(uuid "3bd3fda6-25c1-47e1-91e7-3686a218d468")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(fp_text user "${REFERENCE}"
+			(at 5.45 0.8 0)
+			(layer "F.Fab")
+			(uuid "d1594d8a-f46b-4d08-924e-bbebba9d64c6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 0 0)
+			(size 3.2 3.2)
+			(drill 1.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "6e8b9d32-d5bd-4ce0-beab-6617d66f27ee")
+		)
+		(pad "2" thru_hole circle
+			(at 5.45 0)
+			(size 3.2 3.2)
+			(drill 1.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "c53976f8-18ee-43aa-a819-c4779285a4ee")
+		)
+		(pad "3" thru_hole circle
+			(at 10.9 0)
+			(size 3.2 3.2)
+			(drill 1.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "11e6343e-ef3d-4141-b083-cac1506a4fc7")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-247-3_Vertical.step"
+			(offset
+				(xyz 0 0 0.9)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+)
