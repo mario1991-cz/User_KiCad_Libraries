@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.99")
 	(layer "F.Cu")
-	(descr "TO-220-2 vertical for Sensata Airpax 6700 bimetal thermostat (e.g. 67L075): pads as KiCad TO-220-2_Vertical, bracket back face 2.79 mm behind the lead axis (datasheet; KiCad uses 3.15), body 10.16 x 4.70 mm, bracket 0.76 mm; 3D model is KiCad TO-220-2_Vertical moved 0.36 mm towards the front (https://www.sensata.com/sites/default/files/a/sensata-6700-series-subminiature-bimetal-disc-thermostats-datasheet.pdf)")
+	(descr "TO-220-2 vertical for Sensata Airpax 6700 bimetal thermostat (e.g. 67L075): pads as KiCad TO-220-2_Vertical, bracket back face 2.79 mm behind the lead axis (datasheet; KiCad uses 3.15), body 10.16 x 4.70 mm, bracket 0.76 mm; no silk or courtyard behind the back face (side silk lines end 0.45 mm before it) for mounting at the board edge against a heatsink; 3D model is KiCad TO-220-2_Vertical moved 0.36 mm towards the front (https://www.sensata.com/sites/default/files/a/sensata-6700-series-subminiature-bimetal-disc-thermostats-datasheet.pdf)")
 	(tags "TO-220-2 Vertical RM 5.08mm Sensata Airpax 6700 thermostat 67L075")
 	(property "Reference" "REF**"
 		(at 2.54 3.4 0)
@@ -36,7 +36,7 @@
 			)
 		)
 	)
-	(property "Description" "TO-220-2 vertical for Sensata Airpax 6700 bimetal thermostat (e.g. 67L075): pads as KiCad TO-220-2_Vertical, bracket back face 2.79 mm behind the lead axis (datasheet; KiCad uses 3.15), body 10.16 x 4.70 mm, bracket 0.76 mm; 3D model is KiCad TO-220-2_Vertical moved 0.36 mm towards the front (https://www.sensata.com/sites/default/files/a/sensata-6700-series-subminiature-bimetal-disc-thermostats-datasheet.pdf)"
+	(property "Description" "TO-220-2 vertical for Sensata Airpax 6700 bimetal thermostat (e.g. 67L075): pads as KiCad TO-220-2_Vertical, bracket back face 2.79 mm behind the lead axis (datasheet; KiCad uses 3.15), body 10.16 x 4.70 mm, bracket 0.76 mm; no silk or courtyard behind the back face (side silk lines end 0.45 mm before it) for mounting at the board edge against a heatsink; 3D model is KiCad TO-220-2_Vertical moved 0.36 mm towards the front (https://www.sensata.com/sites/default/files/a/sensata-6700-series-subminiature-bimetal-disc-thermostats-datasheet.pdf)"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -50,16 +50,7 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -2.65 -2.9)
-		(end 7.73 -2.9)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-	)
-	(fp_line
-		(start 7.73 -2.9)
+		(start 7.73 -2.34)
 		(end 7.73 2.02)
 		(stroke
 			(width 0.12)
@@ -78,7 +69,7 @@
 	)
 	(fp_line
 		(start -2.65 2.02)
-		(end -2.65 -2.9)
+		(end -2.65 -2.34)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -95,7 +86,7 @@
 		(layer "F.SilkS")
 	)
 	(fp_rect
-		(start -2.79 -3.04)
+		(start -2.79 -2.79)
 		(end 7.87 2.16)
 		(stroke
 			(width 0.05)
