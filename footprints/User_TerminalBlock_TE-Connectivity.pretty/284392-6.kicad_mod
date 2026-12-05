@@ -1,0 +1,289 @@
+(footprint "284392-6"
+	(version 20241229)
+	(generator "gen_te_tb_fp")
+	(layer "F.Cu")
+	(descr "Terminal block TE Connectivity 284392-6, 6 positions, pitch 3.81mm, side wire entry, screw clamp, stackable with interlock, 12.6mm high, min. recommended edge distance 4.45mm (175 mil, pin row to board edge on the wire entry side), https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=284392&DocType=Customer+Drawing&DocLang=English")
+	(tags "terminal block TE Connectivity Buchanan 284392 284392-6 3.81mm")
+	(property "Reference" "REF**"
+		(at -9.43 5.35 0)
+		(layer "F.SilkS")
+		(uuid "7ea8d9f9-25df-4a37-bf5c-2d25b4c641fc")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "284392-6"
+		(at -9.43 6.85 0)
+		(layer "F.Fab")
+		(uuid "97ad8162-dad5-42bd-bcb4-925a53d20e03")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=284392&DocType=Customer+Drawing&DocLang=English"
+		(at 0.0 0.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "929f3a29-7321-49a4-b9c8-58494114ef9c")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Terminal block TE Connectivity 284392-6, 6 positions, pitch 3.81mm, side wire entry, screw clamp, stackable with interlock, 12.6mm high, min. recommended edge distance 4.45mm (175 mil, pin row to board edge on the wire entry side)"
+		(at 0.0 0.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "326619f5-d4be-40e7-b80f-6c4fa4e8256c")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 1.0 4.1)
+		(end -20.86 4.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "673da47b-0111-44c9-845f-5f49387df6e2")
+	)
+	(fp_line
+		(start -20.86 4.1)
+		(end -20.86 -4.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1af00009-816e-48e2-b972-f08bb227c11a")
+	)
+	(fp_line
+		(start -20.86 -4.1)
+		(end 2.0 -4.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "93373337-d41b-4e4a-9a26-38706360e842")
+	)
+	(fp_line
+		(start 2.0 -4.1)
+		(end 2.0 3.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "106f382c-bbbb-4841-99e4-0a89d378fb9d")
+	)
+	(fp_line
+		(start 2.0 3.1)
+		(end 1.0 4.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "34c7650e-72af-4a36-a2c7-82d25524f51a")
+	)
+	(fp_line
+		(start -20.86 -3.1)
+		(end 2.0 -3.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a673bdc7-86ef-4b31-9c00-eda63451ffde")
+	)
+	(fp_line
+		(start -20.86 -1.99)
+		(end -21.36 -1.99)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1846f387-d0c7-444b-ac50-151f1b352a8c")
+	)
+	(fp_line
+		(start -21.36 -1.99)
+		(end -21.36 -1.21)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5ee81fac-2d6e-492e-be7e-9527b35ef5b8")
+	)
+	(fp_line
+		(start -21.36 -1.21)
+		(end -20.86 -1.21)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "85c99157-b6a4-4636-9ed2-351806f5a6f9")
+	)
+	(fp_line
+		(start -20.86 1.21)
+		(end -21.36 1.21)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "26da6896-ce18-4768-a3c6-5ad9c51b81b2")
+	)
+	(fp_line
+		(start -21.36 1.21)
+		(end -21.36 1.99)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c253494c-fb46-4f3e-aa1e-ccf299dbd32c")
+	)
+	(fp_line
+		(start -21.36 1.99)
+		(end -20.86 1.99)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "54f5a6a8-518e-41b1-bf33-6d1196c7a4d3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -9.43 2.1 0)
+		(layer "F.Fab")
+		(uuid "1a0528e4-85c5-447e-a86e-52d49e96e2fb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -20.75 -4.185)
+		(end 1.89 4.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f942df2b-9da4-44de-8e07-6150dcb89e74")
+	)
+	(fp_line
+		(start -20.75 -3.885)
+		(end 1.89 -3.885)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c2a3bcd3-7f3d-435a-983e-1fc154e66940")
+	)
+	(fp_circle
+		(center 2.87 -3.125)
+		(end 3.31 -3.125)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "a4d17812-e35f-4e62-bec0-9dd690f5a45d")
+	)
+	(fp_rect
+		(start -20.86 -4.6)
+		(end 2.0 4.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1eaaa1eb-32a7-40fd-875c-e6ad3142e0a1")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0.0 0)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.113636)
+		(uuid "569dffd1-6f24-4093-8981-3ddbd9713ac3")
+	)
+	(pad "2" thru_hole circle
+		(at -3.81 0)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0ed2c9a6-0072-4332-b0de-5ca9064f6bd2")
+	)
+	(pad "3" thru_hole circle
+		(at -7.62 0)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d025c57e-9a21-430b-88f9-c55c34479473")
+	)
+	(pad "4" thru_hole circle
+		(at -11.43 0)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "08b14e68-aa9e-41d7-b7e6-f448832623ca")
+	)
+	(pad "5" thru_hole circle
+		(at -15.24 0)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e63354c1-4268-4733-bb92-0608368152c0")
+	)
+	(pad "6" thru_hole circle
+		(at -19.05 0)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1ffea00e-072d-4df0-974b-3147fdaf1838")
+	)
+	(embedded_fonts no)
+	(model "${USER_LIB_DIR}/3dmodels/User_TerminalBlock_TE-Connectivity.3dshapes/284392-6.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
