@@ -1,0 +1,217 @@
+(footprint "284094-2"
+	(version 20241229)
+	(generator "gen_te_tb_fp")
+	(layer "F.Cu")
+	(descr "Terminal block TE Connectivity 284094-2, 2 positions, pitch 5.08mm, top wire entry, screw clamp from the side, stackable with interlock, 8.2mm high, wire protector, min. recommended edge distance 10.79mm (425 mil, pin row to board edge on the screw side), https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=284094&DocType=Customer+Drawing&DocLang=English")
+	(tags "terminal block TE Connectivity Buchanan 284094 284094-2 5.08mm")
+	(property "Reference" "REF**"
+		(at -2.54 2.35 0)
+		(layer "F.SilkS")
+		(uuid "984da84a-946b-4ae2-908c-d6d78bd4f4fc")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "284094-2"
+		(at -2.54 3.85 0)
+		(layer "F.Fab")
+		(uuid "f2e5bfbc-eb19-46d9-a35c-a8be4befae04")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=284094&DocType=Customer+Drawing&DocLang=English"
+		(at 0.0 0.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "549fdf50-0ed1-4654-8d97-30b88b645f73")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Terminal block TE Connectivity 284094-2, 2 positions, pitch 5.08mm, top wire entry, screw clamp from the side, stackable with interlock, 8.2mm high, wire protector, min. recommended edge distance 10.79mm (425 mil, pin row to board edge on the screw side)"
+		(at 0.0 0.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "365927df-9df7-4c82-b882-e24d0c8e71cf")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 1.54 0.75)
+		(end -7.62 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "90ade118-8116-4db0-8d21-9da4c16e65e0")
+	)
+	(fp_line
+		(start -7.62 0.75)
+		(end -7.62 -10.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "378d987f-f607-4900-9fd6-679beb25c16f")
+	)
+	(fp_line
+		(start -7.62 -10.15)
+		(end 2.54 -10.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c86e07fa-5137-452d-a04a-7257186f976e")
+	)
+	(fp_line
+		(start 2.54 -10.15)
+		(end 2.54 -0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "888c2599-1093-4950-9893-f2626af36d7f")
+	)
+	(fp_line
+		(start 2.54 -0.25)
+		(end 1.54 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5adfb9cf-6f73-4961-b479-47a020a4c615")
+	)
+	(fp_line
+		(start -7.62 -5.15)
+		(end -8.22 -5.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "aa2a4fe2-cd56-4aae-bc75-2e525b028e4a")
+	)
+	(fp_line
+		(start -8.22 -5.15)
+		(end -8.22 -0.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "79115dec-3b26-4cab-a16c-80ece9f746b3")
+	)
+	(fp_line
+		(start -8.22 -0.15)
+		(end -7.62 -0.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ac2570dd-a626-4077-a90e-1af4a253df97")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -2.54 -1.25 0)
+		(layer "F.Fab")
+		(uuid "d3b67c2f-a05f-4132-ab74-a51f62fbf1a1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -7.51 -10.26)
+		(end 2.43 1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "ceb8a695-516d-430a-840a-1e8814511b4b")
+	)
+	(fp_line
+		(start -7.51 -9.96)
+		(end 2.43 -9.96)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "04f856da-175f-4d3e-8cd5-73f8ba6d5e30")
+	)
+	(fp_circle
+		(center 3.41 -9.2)
+		(end 3.85 -9.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "aa239ef4-aef4-4a05-bb00-47119b7e269c")
+	)
+	(fp_rect
+		(start -7.62 -10.65)
+		(end 2.54 1.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1595f6ec-3593-450e-b0cf-8f9cf81f0e1a")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0.0 0)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.113636)
+		(uuid "40c7db6d-ad21-4575-a9dc-5e67d8288801")
+	)
+	(pad "2" thru_hole circle
+		(at -5.08 0)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f75d0b7e-81a6-4926-9f32-033db08af05b")
+	)
+	(embedded_fonts no)
+	(model "${USER_LIB_DIR}/3dmodels/User_TerminalBlock_TE-Connectivity.3dshapes/284094-2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -118,7 +118,7 @@ ordinary KiCad/STEP files and need no script.
 | `User_Package_TO_SOT_THT` (footprint) | TO-220-3_Vertical_A2.79mm | Three-lead counterpart of TO-220-2_Vertical_A2.79mm for TO-220 power devices on a heatsink at the board edge (e.g. MJE15032/MJE15033 next to the 67L075 thermostat – all back faces in one line). Pads as KiCad `TO-220-3_Vertical` (1.905 × 2 mm, drill 1.1, pitch 2.54, pad 1 rectangular); **tab back face 2.79 mm behind the lead axis** (KiCad uses 3.15), body 10 × 4.45 mm (−2.79…+1.66), tab line at −1.52. **Silkscreen trimmed on purpose for board-edge mounting** (the part sits against a heatsink at the board edge): no silk and no courtyard behind the back face, side silk lines end 0.45 mm before it. KiCad 3D model with offset (0, −0.36, 0) – tab hole 16.0 mm above the board, lead shoulders 0.3 mm above the board (no collision). |
 | `User_Capacitor_THT` (footprint + 3D) | C_Rect_L5.08mm_W3.18mm_P2.54mm | Radial ceramic capacitor in a 0.200 × 0.125 in (5.08 × 3.18 mm) case at 2.54 mm pitch, e.g. KEMET Goldmax C320 (H 5.84 mm max, leads Ø0.51 mm). KiCad has nothing this size at 2.5 mm pitch: `C_Disc_D5.0mm_W2.5mm_P2.50mm` is 0.7 mm too thin, `C_Rect_L4.6mm_W3.0mm_P2.50mm_MKS02_FKP02` too short. Pads 1.6 mm / drill 0.8 mm as KiCad C_Disc (annular 0.4), body outline on Fab, silk +0.11, courtyard +0.25. 3D = KEMET C320 STEP rotated into KiCad axes in the file (SolidWorks Y-up → Z-up, origin pin 1, frame kept identity), no offset/rotation; body height 6.34 mm (older KEMET maximum 6.60). |
 | `User_Connector` (symbol) | Screw_Terminal_01x24 | Generic 24-position screw terminal; KiCad 10.99 `Connector:Screw_Terminal_01xNN` ends at 01x20. Drawn exactly in the KiCad autogen style (same generator reproduces KiCad's 01x20 byte for byte); footprint filter `TerminalBlock*:* User_TerminalBlock*:*`. |
-| `User_TerminalBlock_TE-Connectivity` (footprints + 3D) | 282834, 284392, 282837, 282845, 796739 (33 parts: 282834-2 … 1-282834-2, 284392-2 … -6, 282837-2 … 1-282837-2, 1-282837-8, 2-282837-4, 282845-2/-3, 796739-2/-3) | TE Connectivity (Buchanan / Eurostyle) PCB screw terminal blocks, side wire entry, pitch 2.54 / 3.81 / 5.08 / 7.62 / 9.52 mm. Footprint and STEP named by the TE part number. Footprints from the TE customer drawings, 3D models = TE STEP re-oriented and coloured. Conventions in the section *TE Connectivity terminal blocks* below. |
+| `User_TerminalBlock_TE-Connectivity` (footprints + 3D) | Side entry: 282834, 1776275, 284392, 282836, 282837, 282845, 796739; top entry: 284093, 284094, 284414, 284415 (55 parts: 282834-2 … 1-282834-2, 1776275-2 … -6, 284392-2 … -6, 282836-2 … 1-282836-0, 282837-2 … 1-282837-2, 1-282837-8, 2-282837-4, 282845-2/-3, 796739-2/-3, 284093-2/-3, 284094-2/-3, 284414-2/-3, 284415-2/-3) | TE Connectivity (Buchanan / Eurostyle) PCB screw terminal blocks, side or top wire entry, pitch 2.54 / 3.5 / 3.81 / 5.0 / 5.08 / 7.62 / 9.52 mm. Footprint and STEP named by the TE part number. Footprints from the TE customer drawings, 3D models = TE STEP re-oriented and coloured. Conventions in the section *TE Connectivity terminal blocks* below. |
 | `spice/TL08x.lib` (model) | TL081, TL084, TL084_QUAD | TI/PSpice Boyle macromodels; TL084_QUAD maps all 14 pins of the quad symbol. |
 | `User_74xx_CSN` (symbols) | Gates: 7400, 7402, 7403, 7404, 7408, 7410, 7411, 7414, 7420, 7421, 7427, 7430, 7432, 7486, 74132, 74HC4002. Flip-flops/latches/registers: 7472, 7474, 74112, 7475, 74174, 74175, 74273, 74373, 74374, 74573, 74574. Counters: 7490, 7493, 74192, 74193. Decoders/multiplexers: 7442, 7447, 74138, 74154, 74151, 74153, 74157. Shift registers: 74164, 74165, 74595. Buffers/transceivers: 74125, 74126, 74244, 74245. Other: 7483, 7485, 74123. Counters (drawn from function): 74161, 74163, 74191. | Classic ČSN / TESLA style (unofficial, see warning above). 7447 drawn after the GDR D147 (TESLA made no 7447). |
 | `User_4xxx_CSN` (symbols) | Gates: 4001, 4011, 4012, 4023, 4025, 4069, 4070, 4071, 4077, 4081, 4093, 40106, 4049, 4050. Flip-flops/latches: 4013, 4027, 4043. Counters: 4017, 4029, 4040, 4060, 4518, 4520. Decoders: 4028, 4511. Analog: 4066, 4051, 4052, 4053. Shift registers: 4015, 4021, 4094. Other: 4046 (PLL), 4538 (monostable). | Classic ČSN / TESLA style (unofficial). 4050, 4051, 4053, 4066, 4081, 4518 after TESLA MHB catalogue drawings, the rest drawn from function. |
@@ -128,16 +128,24 @@ Library `User_TerminalBlock_TE-Connectivity` (only parts from the user's TE list
 - Names: footprint = STEP = TE part number (e.g. `282837-3`, `1-282837-2`). Symbol: `Connector:Screw_Terminal_01xNN`.
 - Orientation: origin at pin 1; wire entry towards −Y (top of the footprint); pin 1 is the left-hand pin when
   looking into the wire entries (right-hand end in the top view), other pins along −X.
+- Top-entry series (284093, 284094, 284414, 284415): the front is the SCREW side - it faces −Y and the board
+  edge (double line, edge distance); pin 1 is the left-hand pin when looking at the screws. The pin row lies
+  near the back of the body, so these blocks take 10.9 mm (284093/284094) or 14.1 mm (284414/284415) of board depth.
 - Holes: max pin size incl. tolerance → diagonal + 0.1 mm, rounded up to 0.1 mm; compared with the TE
   recommendation. Where TE recommends less than the pin diagonal, the larger drill is used
-  (284392 / 282837: 1.3 mm instead of 1.1; 282845: 1.5 instead of 1.4; 796739: 1.7 instead of 1.3).
+  (284392 / 282836 / 282837 / 284093 / 284094 / 284414 / 284415: 1.3 mm instead of 1.1; 282845: 1.5 instead of 1.4;
+  796739: 1.7 instead of 1.3). Exception 1776275 (round pin Ø0.9): drill 1.2 / pad 2.0 per the TE layout,
+  proven in long-term use.
   Annular ring per pitch; pitch ≥ 7.5 mm always 0.7 mm (heavier wires). Pin 1 roundrect.
 - Silkscreen: body outline, wire entry side marked by a double line, pin 1 = filled dot (Ø1 mm) beside the
   body end at pin 1 (also visible on the first block of a stacked assembly).
 - Stackable series (interlock): courtyard at the body ends, so blocks can be placed end to end at their pitch.
 - Board edge: the Description gives the minimum recommended distance from the pin row to the board edge
-  on the wire entry side (smallest multiple of the placement grid leaving ≥ 0.1 mm body-to-edge, silk ≥ 0.2 mm inside).
-- 3D models: TE STEP, placed in KiCad axes inside the file (no offset/rotation), housing green, pins tin, screws steel.
+  on the wire entry side (screw side for top entry) - smallest multiple of the placement grid (25 mil for inch
+  pitches, 0.25 mm for metric pitches) leaving ≥ 0.1 mm body-to-edge, silk ≥ 0.2 mm inside. It is a minimum:
+  placing on a coarser grid just moves the block further from the edge.
+- 3D models: TE STEP, placed in KiCad axes inside the file (no offset/rotation), housing green (1776275 blue),
+  pins tin, screws steel.
 
 ## Heatsinks and DRC
 A heatsink is a separate part (HS*) placed over its transistor or regulator, so the courtyards overlap and the mounting hole lies inside the heatsink courtyard. The project templates (JLC_2L, JLC_4L, TSM_2L) contain a custom rule `Heatsink courtyard` that ignores exactly these two checks between HS* and Q*/U*/D*; any other part overlapping a heatsink is still reported. For older projects copy the rule into the project's `.kicad_dru`.
