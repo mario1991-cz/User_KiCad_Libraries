@@ -1,0 +1,197 @@
+(footprint "1546551-2"
+	(version 20241229)
+	(generator "gen_te_tb_fp")
+	(layer "F.Cu")
+	(descr "Terminal block TE Connectivity 1546551-2, 2 positions, pitch 3.5mm, side wire entry, screw clamp, 8.5mm low profile, min. recommended edge distance 3.75mm (pin row to board edge on the wire entry side), https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1546551&DocType=Customer+Drawing&DocLang=English")
+	(tags "terminal block TE Connectivity Buchanan 1546551 1546551-2 3.5mm")
+	(property "Reference" "REF**"
+		(at -1.75 5.1 0)
+		(layer "F.SilkS")
+		(uuid "625a0ff3-4d9b-48ae-b827-f79346782839")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "1546551-2"
+		(at -1.75 6.6 0)
+		(layer "F.Fab")
+		(uuid "b2904a7a-a36f-4444-915e-120e7bd7c6e2")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1546551&DocType=Customer+Drawing&DocLang=English"
+		(at 0.0 0.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2bbddf47-97cd-4c7b-a0bc-1fca4b8ac0cc")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Terminal block TE Connectivity 1546551-2, 2 positions, pitch 3.5mm, side wire entry, screw clamp, 8.5mm low profile, min. recommended edge distance 3.75mm (pin row to board edge on the wire entry side)"
+		(at 0.0 0.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b1a10b82-6df8-4d6f-88bf-3c3be9cef33f")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 0.75 3.85)
+		(end -5.25 3.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "55725d45-7129-4f74-8922-f3d218ff6854")
+	)
+	(fp_line
+		(start -5.25 3.85)
+		(end -5.25 -3.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "09681bb5-8f47-447e-a9a4-51f1cbfa41ba")
+	)
+	(fp_line
+		(start -5.25 -3.45)
+		(end 1.75 -3.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "26d5367a-b082-4010-9f35-0b0e1d06e6d2")
+	)
+	(fp_line
+		(start 1.75 -3.45)
+		(end 1.75 2.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5481e909-616c-4912-8a91-75417e9afd95")
+	)
+	(fp_line
+		(start 1.75 2.85)
+		(end 0.75 3.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "499e65c6-c234-432e-b41c-05119c840c10")
+	)
+	(fp_line
+		(start -5.25 -2.45)
+		(end 1.75 -2.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c79c3708-e496-4f28-9dbf-483894e283d4")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -1.75 1.85 0)
+		(layer "F.Fab")
+		(uuid "bd94230c-61f0-46d3-998e-1f5d4ccc4c3f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -5.36 -3.49)
+		(end 1.86 3.96)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "10eab8ec-7c17-4a4d-8462-8096826af8cb")
+	)
+	(fp_line
+		(start -5.36 -3.19)
+		(end 1.86 -3.19)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d7d63dd4-e4bc-49b3-a97a-10ee71f38367")
+	)
+	(fp_circle
+		(center 2.67 0.0)
+		(end 3.11 0.0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "d0aa3460-173c-48ae-a360-9be09ad456a9")
+	)
+	(fp_rect
+		(start -5.75 -3.95)
+		(end 2.25 4.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e803cd48-4f61-4446-bbf8-184b384b3486")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0.0 0)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.113636)
+		(uuid "46da931f-8053-4402-899c-6c64b2e2994f")
+	)
+	(pad "2" thru_hole circle
+		(at -3.5 0)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "946011c9-d235-4ec5-ac2e-0fa17eeda6f7")
+	)
+	(embedded_fonts no)
+	(model "${USER_LIB_DIR}/3dmodels/User_TerminalBlock_TE-Connectivity.3dshapes/1546551-2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

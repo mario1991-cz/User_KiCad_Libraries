@@ -1,0 +1,289 @@
+(footprint "1776244-6"
+	(version 20241229)
+	(generator "gen_te_tb_fp")
+	(layer "F.Cu")
+	(descr "Terminal block TE Connectivity 1776244-6, 6 positions, pitch 5.0mm, side wire entry, screw clamp with wire protector, stackable with interlock, 10.0mm high, blue, min. recommended edge distance 3.50mm (pin row to board edge on the wire entry side), https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1776244&DocType=Customer+Drawing&DocLang=English")
+	(tags "terminal block TE Connectivity Buchanan 1776244 1776244-6 5.0mm")
+	(property "Reference" "REF**"
+		(at -12.5 5.45 0)
+		(layer "F.SilkS")
+		(uuid "bc986975-e9b5-4364-945c-63cf6129567b")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "1776244-6"
+		(at -12.5 6.95 0)
+		(layer "F.Fab")
+		(uuid "2d168030-e9f3-4fb3-9bc5-ba478029de09")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1776244&DocType=Customer+Drawing&DocLang=English"
+		(at 0.0 0.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9919b5f7-1fbb-4c3f-81fd-ba4fefb10be2")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Terminal block TE Connectivity 1776244-6, 6 positions, pitch 5.0mm, side wire entry, screw clamp with wire protector, stackable with interlock, 10.0mm high, blue, min. recommended edge distance 3.50mm (pin row to board edge on the wire entry side)"
+		(at 0.0 0.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d9da5831-2de8-4f83-a737-26f7bf80d532")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 1.5 4.2)
+		(end -27.5 4.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "68980f05-7a51-4b95-b0a2-a99380e4ff06")
+	)
+	(fp_line
+		(start -27.5 4.2)
+		(end -27.5 -3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "09375676-42a5-4796-ae4c-2b4b7985bf55")
+	)
+	(fp_line
+		(start -27.5 -3.3)
+		(end 2.5 -3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f1a99ef4-f827-489a-b459-eaca5013e8c5")
+	)
+	(fp_line
+		(start 2.5 -3.3)
+		(end 2.5 3.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "61838011-7dca-4fba-8cfd-058749a1bc9e")
+	)
+	(fp_line
+		(start 2.5 3.2)
+		(end 1.5 4.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "651f23fd-f864-4452-8bee-165a91a25214")
+	)
+	(fp_line
+		(start -27.5 -2.3)
+		(end 2.5 -2.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "97aa8297-a3e8-4420-ae5c-f5aab1cf54e7")
+	)
+	(fp_line
+		(start -27.5 -2.1)
+		(end -28.08 -2.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7f5bc0f5-f434-4332-8df7-5e7c0f7bda45")
+	)
+	(fp_line
+		(start -28.08 -2.1)
+		(end -28.08 -1.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "169e99b5-29a2-4f87-ad47-de6635978197")
+	)
+	(fp_line
+		(start -28.08 -1.1)
+		(end -27.5 -1.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3774a754-9bdd-4586-97dc-41150e4a6f19")
+	)
+	(fp_line
+		(start 2.5 2.4)
+		(end 3.08 2.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "35862db0-b32d-4ae5-ac6b-a3963a0b9ed5")
+	)
+	(fp_line
+		(start 3.08 2.4)
+		(end 3.08 3.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e581e030-5f2a-45e4-8cec-3700863b9f48")
+	)
+	(fp_line
+		(start 3.08 3.4)
+		(end 2.5 3.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "49615709-7430-47ff-8734-398fba13b872")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -12.5 2.2 0)
+		(layer "F.Fab")
+		(uuid "c9e2529b-7ee7-40bc-aba5-8201aee6c188")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -27.39 -3.24)
+		(end 2.39 4.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "384b10d0-5a90-41a4-a523-3bbdc6e84c4a")
+	)
+	(fp_line
+		(start -27.39 -2.94)
+		(end 2.39 -2.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "00d2482e-ba68-4727-a04a-f0d77e5be516")
+	)
+	(fp_circle
+		(center 3.78 -2.18)
+		(end 4.22 -2.18)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "a77995ea-8d07-4694-9e8a-7c94ead41521")
+	)
+	(fp_rect
+		(start -27.5 -3.8)
+		(end 2.5 4.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0ec5afc0-bd09-409a-a109-dc63a19c9dae")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0.0 0)
+		(size 2.0 2.0)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.125)
+		(uuid "2d6859c3-1aea-4954-81c0-41611f15b03c")
+	)
+	(pad "2" thru_hole circle
+		(at -5.0 0)
+		(size 2.0 2.0)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bd7f8a02-125a-4856-bc6b-f4bc93855cbe")
+	)
+	(pad "3" thru_hole circle
+		(at -10.0 0)
+		(size 2.0 2.0)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bc58cf64-1cf1-4eef-a6d6-d8aa88af412a")
+	)
+	(pad "4" thru_hole circle
+		(at -15.0 0)
+		(size 2.0 2.0)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1906acc2-a1b9-4d43-b12e-350572c05a94")
+	)
+	(pad "5" thru_hole circle
+		(at -20.0 0)
+		(size 2.0 2.0)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d9d881ac-e76b-46ae-b55e-fdeec928c34c")
+	)
+	(pad "6" thru_hole circle
+		(at -25.0 0)
+		(size 2.0 2.0)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b3502ad9-8d03-43cc-9fb4-4f07b6298c37")
+	)
+	(embedded_fonts no)
+	(model "${USER_LIB_DIR}/3dmodels/User_TerminalBlock_TE-Connectivity.3dshapes/1776244-6.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
