@@ -1,0 +1,227 @@
+(footprint "Fischer_SK448_60_3xM3_L"
+	(version 20261017)
+	(generator "pcbnew")
+	(generator_version "10.99")
+	(layer "F.Cu")
+	(descr "Fischer Elektronik SK 448 60 3 x M3 L extruded heatsink for PCB mounting, 60 x 12.5 x 27.95 mm, 7.1 K/W, black anodized, plate 3.5 mm; 3x M3 thread at 10/30/50 mm, 20.6 mm above the board, for TO-220 (also TO-218/247/248/3P) screwed on the flat face; 2 solder pins dia 2.3 max, 40 mm apart, 6.25 mm behind the flat face: pads 1, 2, drill 2.4 mm, pad 3.8 mm (annular ring 0.7 mm); origin = pin 1 of a TO-220 at the middle position (tab back face 2.5 mm behind the lead axis; use TO-220-3_Vertical_A2.5mm_Z4.6mm)")
+	(tags "heatsink TO-220 TO-247 Fischer SK448 SK 448 PCB solder pins")
+	(property "Reference" "REF**"
+		(at -7.46 -8.75 0)
+		(layer "F.SilkS")
+		(uuid "40475bcb-0461-4cf2-8a11-daddca5b7327")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Fischer_SK448_60_3xM3_L"
+		(at 2.54 -13 0)
+		(layer "F.Fab")
+		(uuid "a15a254c-8827-41ad-81af-5a28a96e7449")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.fischerelektronik.de/web_fischer/en_GB/VA/SK448603xM3L/datasheet.xhtml"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "114e3762-5b86-4078-8b95-ff04c393fd17")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Fischer Elektronik SK 448 60 3 x M3 L extruded heatsink for PCB mounting, 60 x 12.5 x 27.95 mm, 7.1 K/W, black anodized, plate 3.5 mm; 3x M3 thread at 10/30/50 mm, 20.6 mm above the board, for TO-220 (also TO-218/247/248/3P) screwed on the flat face; 2 solder pins dia 2.3 max, 40 mm apart, 6.25 mm behind the flat face: pads 1, 2, drill 2.4 mm, pad 3.8 mm (annular ring 0.7 mm); origin = pin 1 of a TO-220 at the middle position (tab back face 2.5 mm behind the lead axis; use TO-220-3_Vertical_A2.5mm_Z4.6mm)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6ad63212-71d7-4192-a40b-759a5e15364c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -27.46 -15)
+		(end 32.54 -2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7e0f7d88-12dd-4d2c-9b9b-4e414108c117")
+	)
+	(fp_line
+		(start -27.46 -6)
+		(end 32.54 -6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8150b4ff-2ea4-48fa-bd39-ddb12002aada")
+	)
+	(fp_line
+		(start -17.46 -2.5)
+		(end -17.46 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "abfe57dc-ecac-4689-a079-9c0e7f0150d2")
+	)
+	(fp_line
+		(start 2.54 -2.5)
+		(end 2.54 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5fcb8c1c-2865-4ecc-b63e-0e14e1219750")
+	)
+	(fp_line
+		(start 22.54 -2.5)
+		(end 22.54 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "334abd21-fb71-4caa-9790-eff01e9ffe2d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 12.54 -8.75 0)
+		(layer "F.Fab")
+		(uuid "938c44b9-e1d7-4573-990c-f22cb94c3d7e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -27.58 -15.12)
+		(end 32.66 -15.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fb70c3bc-ab58-4eae-afd9-2754061a4530")
+	)
+	(fp_line
+		(start -27.58 -15.12)
+		(end -27.58 -2.38)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "479eb536-371d-4a3b-8a59-30149211472b")
+	)
+	(fp_line
+		(start 32.66 -15.12)
+		(end 32.66 -2.38)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bb67983e-b5e5-4e62-ad95-07a9bbd3fade")
+	)
+	(fp_line
+		(start -27.58 -2.38)
+		(end -22.87 -2.38)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3e8c223e-abf1-4365-b8d0-e5502182584a")
+	)
+	(fp_line
+		(start -12.05 -2.38)
+		(end -2.87 -2.38)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5f4e875a-a5e5-4562-9d03-f11f9c2ca452")
+	)
+	(fp_line
+		(start 7.95 -2.38)
+		(end 17.13 -2.38)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "18954ae3-180f-4593-872d-975d4c14dc84")
+	)
+	(fp_line
+		(start 27.95 -2.38)
+		(end 32.66 -2.38)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d7ff1578-45ea-4390-bed5-5c578e8f7f70")
+	)
+	(fp_rect
+		(start -27.71 -15.25)
+		(end 32.79 -2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c682c022-cab9-476e-a800-897c9d21e305")
+	)
+	(pad "1" thru_hole circle
+		(at -17.46 -8.75)
+		(size 3.8 3.8)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b813bc64-798a-4808-b83d-17af969eaf64")
+	)
+	(pad "2" thru_hole circle
+		(at 22.54 -8.75)
+		(size 3.8 3.8)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "37c4afde-f66c-4090-9085-fb51a47da5a7")
+	)
+	(embedded_fonts no)
+	(model "${USER_LIB_DIR}/3dmodels/User_Heatsink.3dshapes/Fischer_SK448_60_3xM3_L.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
