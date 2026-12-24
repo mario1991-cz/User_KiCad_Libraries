@@ -1,0 +1,183 @@
+(footprint "KFC-A06-5"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "10.99")
+	(layer "F.Cu")
+	(descr "Tact switch KFC-A06-5 (KFC-A06-C-1-5), 6 x 6 mm, height 5 mm, THT; pin spacing 6.5 x 4.5 mm, drill 1.1 mm, pads 2.2 mm (annular ring 0.55 mm, mechanically stressed pins); pads 1-2 and 3-4 are connected inside the switch; origin = pad 1 (square)")
+	(tags "tact switch push button 6x6 KFC-A06")
+	(property "Reference" "REF**"
+		(at 2.25 -8.64 0)
+		(layer "F.SilkS")
+		(uuid "f87f8d1d-d0f1-5654-9a2d-0d08789d1f75")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "KFC-A06-5"
+		(at 2.25 2.54 0)
+		(layer "F.Fab")
+		(uuid "847b08d9-e80e-5dfe-9594-3b144843d3ff")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.halltronics.com/product/tactile-switches/HT236273/kfc-a06-c-1-5"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7f940687-50e0-56ed-b99f-0ef2c7bf7eb7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Tact switch KFC-A06-5 (KFC-A06-C-1-5), 6 x 6 mm, height 5 mm, THT; pin spacing 6.5 x 4.5 mm, drill 1.1 mm, pads 2.2 mm (annular ring 0.55 mm, mechanically stressed pins); pads 1-2 and 3-4 are connected inside the switch; origin = pad 1 (square)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "74c766c5-4671-537d-9c90-4b8c1868c298")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -1 -1.4)
+		(end -1 -5.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b52d1993-1f11-5ddd-be20-838a3a8d9391")
+	)
+	(fp_line
+		(start 5.5 -1.4)
+		(end 5.5 -5.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a5508897-d930-5611-b394-0ce1f31657a3")
+	)
+	(fp_line
+		(start 1.5 0.25)
+		(end 3 0.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3328c215-c3ee-5d3a-9c17-3d034d1f4ecd")
+	)
+	(fp_line
+		(start 1.5 -6.75)
+		(end 3 -6.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ca8c1659-eb52-577e-87a7-1e9272765e64")
+	)
+	(fp_rect
+		(start -1.5 -8)
+		(end 6 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "97e078a5-acb5-5ebf-a1bf-bf558d1a4584")
+	)
+	(fp_rect
+		(start -0.75 -6.25)
+		(end 5.25 -0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ee402d0b-b7af-59e1-a35d-5edcde36d7ab")
+	)
+	(fp_circle
+		(center 2.25 -3.25)
+		(end 2.25 -5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f07cc008-e784-5b3a-b2ad-9563a2a4b1c6")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.25 -3.25 0)
+		(layer "F.Fab")
+		(uuid "4edc3c1d-fbc3-5301-9c78-cdc3543a840e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.2 2.2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7b94ebff-d3fd-5a0e-84ad-2109b135a3db")
+	)
+	(pad "2" thru_hole circle
+		(at 0 -6.5)
+		(size 2.2 2.2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "897fad6e-c93e-5e61-88a4-4e6790b262f2")
+	)
+	(pad "3" thru_hole circle
+		(at 4.5 0)
+		(size 2.2 2.2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "85f002aa-b71a-517a-989a-8f00d036c947")
+	)
+	(pad "4" thru_hole circle
+		(at 4.5 -6.5)
+		(size 2.2 2.2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "75326dd6-2c9e-51d7-8c95-80a497b6017d")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
+)
